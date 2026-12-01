@@ -69,6 +69,21 @@
             "default_check": true
         },
         {
+            "name": "礼包购买_進擊的阿羽",
+            "entry": "礼包购买_進擊的阿羽",
+            "default_check": true,
+            "group": [
+                "日常"
+            ],
+            "controller": [
+                "安卓端（模拟器）"
+            ],
+            "resource": [
+                "KOG"
+            ],
+            "description": "自动购买進擊的阿羽礼包"
+        },
+        {
             "name": "礼包购买_沈魚落雁",
             "entry": "礼包购买_沈魚落雁",
             "description": "自动购买沈魚落雁礼包",
@@ -146,7 +161,7 @@
         {
             "name": "活动奖励_進擊的阿羽",
             "entry": "活动奖励_進擊的阿羽",
-            "description": "進擊的阿羽活动奖励，可选择使用遥控骰子或火箭",
+            "description": "進擊的阿羽小游戏，可选择使用遥控骰子或火箭",
             "controller": [
                 "安卓端（模拟器）"
             ],
@@ -164,7 +179,7 @@
         {
             "name": "活动奖励_沈魚落雁",
             "entry": "活动奖励_沈魚落雁",
-            "description": "进行沈魚落雁活动小游戏",
+            "description": "沈魚落雁小游戏",
             "default_check": false,
             "group": [
                 "小工具"
