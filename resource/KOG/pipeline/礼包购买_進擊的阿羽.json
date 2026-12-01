@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796099284339,
+            "lastSyncTime": 1796106817757,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "E:\\.Workspace\\MAA\\MaaKOG\\resource\\KOG\\pipeline\\礼包购买_進擊的阿羽.json",
             "savedViewport": {
-                "x": -2322,
-                "y": 505,
-                "zoom": 0.67
+                "x": -1740,
+                "y": 351,
+                "zoom": 0.58
             },
             "filename": "礼包购买_進擊的阿羽",
             "version": "v2.1.3"
@@ -112,6 +112,69 @@
             }
         }
     },
+    "使用_進擊的阿羽": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    277,
+                    928,
+                    165,
+                    50
+                ],
+                "template": [
+                    "钻石_完整.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "timeout": 10000,
+        "next": [
+            "點擊繼續_進擊的阿羽"
+        ],
+        "on_error": [
+            "[Anchor]锚点_礼包页面_進擊的阿羽"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5637,
+                "y": -398
+            }
+        }
+    },
+    "加10_進擊的阿羽": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    548,
+                    822,
+                    60,
+                    44
+                ],
+                "expected": [
+                    "\\+10"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 5,
+        "repeat_delay": 200,
+        "next": [
+            "使用_進擊的阿羽"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5311,
+                "y": -364
+            }
+        }
+    },
     "检测_活动页_進擊的阿羽": {
         "recognition": {
             "type": "OCR",
@@ -142,6 +205,12 @@
         "recognition": {
             "type": "TemplateMatch",
             "param": {
+                "roi": [
+                    166,
+                    1173,
+                    552,
+                    106
+                ],
                 "template": [
                     "礼包.png"
                 ]
@@ -308,69 +377,6 @@
             "position": {
                 "x": 6008,
                 "y": -420
-            }
-        }
-    },
-    "使用_進擊的阿羽": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    277,
-                    928,
-                    165,
-                    50
-                ],
-                "template": [
-                    "钻石_完整.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 1000,
-        "timeout": 10000,
-        "next": [
-            "點擊繼續_進擊的阿羽"
-        ],
-        "on_error": [
-            "[Anchor]锚点_礼包页面_進擊的阿羽"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5637,
-                "y": -398
-            }
-        }
-    },
-    "加10_進擊的阿羽": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    548,
-                    822,
-                    60,
-                    44
-                ],
-                "expected": [
-                    "\\+10"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "repeat": 5,
-        "repeat_delay": 200,
-        "next": [
-            "使用_進擊的阿羽"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5311,
-                "y": -364
             }
         }
     }

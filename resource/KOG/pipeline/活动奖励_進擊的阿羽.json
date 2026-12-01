@@ -3,17 +3,25 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796105581443,
+            "lastSyncTime": 1796106986920,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "E:\\.Workspace\\MAA\\MaaKOG\\resource\\KOG\\pipeline\\活动奖励_進擊的阿羽.json",
             "savedViewport": {
-                "x": -2568,
-                "y": 344,
+                "x": -2744,
+                "y": 404,
                 "zoom": 0.58
             },
             "filename": "活动奖励_進擊的阿羽",
             "version": "v2.1.3"
+        }
+    },
+    "$__mpe_external_空节点_活动奖励_進擊的阿羽": {
+        "$__mpe_code": {
+            "position": {
+                "x": 6572,
+                "y": -37
+            }
         }
     },
     "$__mpe_external_主界面_活动奖励_進擊的阿羽": {
@@ -108,6 +116,12 @@
         "recognition": {
             "type": "TemplateMatch",
             "param": {
+                "roi": [
+                    613,
+                    879,
+                    86,
+                    85
+                ],
                 "template": [
                     "塞子6.png"
                 ]
@@ -340,6 +354,12 @@
         "recognition": {
             "type": "TemplateMatch",
             "param": {
+                "roi": [
+                    629,
+                    636,
+                    83,
+                    84
+                ],
                 "template": [
                     "火箭.png"
                 ]
@@ -433,6 +453,12 @@
         "recognition": {
             "type": "TemplateMatch",
             "param": {
+                "roi": [
+                    354,
+                    967,
+                    157,
+                    154
+                ],
                 "template": [
                     "遙控骰子列表.png"
                 ]
@@ -458,14 +484,16 @@
                 65
             ]
         },
-        "timeout": 10000,
         "next": [
             "塞子6_進擊的阿羽"
         ],
+        "on_error": [
+            "空节点"
+        ],
         "$__mpe_code": {
             "position": {
-                "x": 6184,
-                "y": -260
+                "x": 6180,
+                "y": -270
             }
         }
     }

@@ -141,7 +141,7 @@
         },
         "post_delay": 1000,
         "next": [
-            "禮包__啟示錄",
+            "禮包_啟示錄",
             "[JumpBack]寶箱_啟示錄"
         ],
         "$__mpe_code": {
@@ -199,10 +199,16 @@
             }
         }
     },
-    "禮包__啟示錄": {
+    "禮包_啟示錄": {
         "recognition": {
             "type": "TemplateMatch",
             "param": {
+                "roi": [
+                    166,
+                    1173,
+                    552,
+                    106
+                ],
                 "template": [
                     "礼包.png"
                 ]
