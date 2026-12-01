@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796096417204,
+            "lastSyncTime": 1796105581443,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "E:\\.Workspace\\MAA\\MaaKOG\\resource\\KOG\\pipeline\\活动奖励_進擊的阿羽.json",
             "savedViewport": {
-                "x": -1932,
-                "y": 424,
-                "zoom": 0.44
+                "x": -2568,
+                "y": 344,
+                "zoom": 0.58
             },
             "filename": "活动奖励_進擊的阿羽",
             "version": "v2.1.3"
@@ -43,23 +43,17 @@
     "$__mpe_external_返回入口_活动奖励_進擊的阿羽": {
         "$__mpe_code": {
             "position": {
-                "x": 5456,
-                "y": 975
+                "x": 5465,
+                "y": 989
             }
         }
     },
     "$__mpe_external_點擊任意位置繼續_活动奖励_進擊的阿羽": {
         "$__mpe_code": {
             "position": {
-                "x": 7020,
-                "y": -760
-            },
-            "extra_positions": [
-                {
-                    "x": 6174,
-                    "y": 620
-                }
-            ]
+                "x": 7033,
+                "y": 436
+            }
         }
     },
     "主界面检测_進擊的阿羽奖励": {
@@ -122,7 +116,7 @@
         "action": {
             "type": "Click"
         },
-        "timeout": 5000,
+        "timeout": 10000,
         "next": [
             "點擊任意位置繼續"
         ],
@@ -157,7 +151,7 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 5837,
+                "x": 5827,
                 "y": -378
             }
         }
@@ -181,8 +175,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 5830,
-                "y": 21
+                "x": 5807,
+                "y": 35
             }
         }
     },
@@ -201,7 +195,7 @@
                 ]
             }
         },
-        "timeout": 5000,
+        "timeout": 10000,
         "next": [
             "[JumpBack]遙控骰子（自选点数）",
             "[JumpBack]火箭（自动完成一圈）",
@@ -209,8 +203,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 5097,
-                "y": 305
+                "x": 5085,
+                "y": 287
             }
         }
     },
@@ -234,8 +228,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4443,
-                "y": 292
+                "x": 4446,
+                "y": 301
             }
         }
     },
@@ -272,8 +266,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4758,
-                "y": 295
+                "x": 4764,
+                "y": 277
             }
         }
     },
@@ -372,6 +366,7 @@
     "火箭（自动完成一圈）": {
         "max_hit": 1,
         "next": [
+            "[JumpBack]點擊任意位置繼續",
             "[JumpBack]火箭数大于0_進擊的阿羽",
             "火箭数等于0_進擊的阿羽"
         ],
@@ -423,6 +418,7 @@
     "遙控骰子（自选点数）": {
         "max_hit": 1,
         "next": [
+            "[JumpBack]點擊任意位置繼續",
             "[JumpBack]塞子数大于0_進擊的阿羽",
             "塞子数等于0_進擊的阿羽"
         ],
@@ -462,14 +458,14 @@
                 65
             ]
         },
-        "timeout": 2000,
+        "timeout": 10000,
         "next": [
             "塞子6_進擊的阿羽"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6177,
-                "y": -255
+                "x": 6184,
+                "y": -260
             }
         }
     }
