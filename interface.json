@@ -144,12 +144,30 @@
             "default_check": true
         },
         {
+            "name": "活动奖励_進擊的阿羽",
+            "entry": "活动奖励_進擊的阿羽",
+            "description": "進擊的阿羽活动奖励，可选择使用遥控骰子或火箭",
+            "controller": [
+                "安卓端（模拟器）"
+            ],
+            "resource": [
+                "KOG"
+            ],
+            "group": [
+                "小工具"
+            ],
+            "option": [
+                "遥控骰子",
+                "火箭"
+            ]
+        },
+        {
             "name": "活动奖励_沈魚落雁",
             "entry": "活动奖励_沈魚落雁",
             "description": "进行沈魚落雁活动小游戏",
             "default_check": false,
             "group": [
-                "日常"
+                "小工具"
             ],
             "controller": [
                 "安卓端（模拟器）"
@@ -172,6 +190,27 @@
                 "KOG"
             ],
             "description": "自动快速战斗，只使用大于12小时的仙果"
+        },
+        {
+            "name": "每日奖励领取",
+            "entry": "每日奖励领取",
+            "description": "领取每日奖励，可选择领取项目",
+            "controller": [
+                "安卓端（模拟器）"
+            ],
+            "resource": [
+                "KOG"
+            ],
+            "group": [
+                "日常"
+            ],
+            "option": [
+                "文姬管家",
+                "VIP礼包",
+                "月卡",
+                "每日禮包"
+            ],
+            "default_check": true
         },
         {
             "name": "啟示錄",
@@ -219,7 +258,7 @@
         {
             "name": "抽卡_武将",
             "entry": "抽卡_武将",
-            "description": "自动抽取武将，任务需要手动停止",
+            "description": "自动抽取没有武将，任务需要手动停止",
             "group": [
                 "小工具"
             ],
@@ -233,7 +272,7 @@
         {
             "name": "抽卡_精选卡池",
             "entry": "抽卡_精选卡池",
-            "description": "自动抽取精选卡池，任务需要手动停止",
+            "description": "自动抽取没有精选卡池，任务需要手动停止",
             "controller": [
                 "安卓端（模拟器）"
             ],
@@ -247,7 +286,7 @@
         {
             "name": "抽卡_塑靈",
             "entry": "抽卡_塑靈",
-            "description": "自动抽取塑靈，任务需要手动停止",
+            "description": "自动抽取塑靈，每个池子抽取2个，任务需要手动停止",
             "controller": [
                 "安卓端（模拟器）"
             ],
@@ -261,7 +300,7 @@
         {
             "name": "抽卡_超凡者",
             "entry": "抽卡_超凡者",
-            "description": "自动抽取超凡者，任务需要手动停止",
+            "description": "自动抽取超凡者，每个池子抽取2个，任务需要手动停止",
             "controller": [
                 "安卓端（模拟器）"
             ],
@@ -331,7 +370,7 @@
         {
             "name": "宝物升级",
             "entry": "宝物升级",
-            "description": "在宝物突破页面开始，任务需要手动停止",
+            "description": "在宝物突破页面开始，自动升级没有满级的宝物，任务需要手动停止",
             "controller": [
                 "安卓端（模拟器）"
             ],
@@ -343,13 +382,190 @@
             ]
         }
     ],
+    "option": {
+        "文姬管家": {
+            "type": "switch",
+            "label": "文姬管家",
+            "default_case": "Yes",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "文姬管家": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "文姬管家": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "controller": [
+                "安卓端（模拟器）"
+            ],
+            "resource": [
+                "KOG"
+            ]
+        },
+        "VIP礼包": {
+            "type": "switch",
+            "label": "VIP礼包",
+            "default_case": "Yes",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "VIP礼包_每日奖励": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "VIP礼包_每日奖励": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "controller": [
+                "安卓端（模拟器）"
+            ],
+            "resource": [
+                "KOG"
+            ]
+        },
+        "月卡": {
+            "type": "switch",
+            "label": "月卡",
+            "default_case": "Yes",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "月卡_每日奖励": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "月卡_每日奖励": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "controller": [
+                "安卓端（模拟器）"
+            ],
+            "resource": [
+                "KOG"
+            ]
+        },
+        "每日禮包": {
+            "type": "switch",
+            "label": "每日禮包",
+            "default_case": "Yes",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "每日禮包_每日奖励": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "每日禮包_每日奖励": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "controller": [
+                "安卓端（模拟器）"
+            ],
+            "resource": [
+                "KOG"
+            ]
+        },
+        "遥控骰子": {
+            "type": "switch",
+            "label": "遥控骰子",
+            "default_case": "Yes",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "遙控骰子（自选点数）": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "遙控骰子（自选点数）": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "controller": [
+                "安卓端（模拟器）"
+            ],
+            "resource": [
+                "KOG"
+            ]
+        },
+        "火箭": {
+            "type": "switch",
+            "label": "火箭",
+            "default_case": "Yes",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "火箭（自动完成一圈）": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "火箭（自动完成一圈）": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "controller": [
+                "安卓端（模拟器）"
+            ],
+            "resource": [
+                "KOG"
+            ]
+        }
+    },
     "group": [
         {
             "name": "日常",
             "default_expand": true
         },
         {
-            "name": "小工具"
+            "name": "小工具",
+            "default_expand": false
         }
     ]
 }

@@ -130,6 +130,15 @@ def install_chores():
         install_path,
     )
 
+    # 首次启动预设配置模板：仅在全新安装时由 MFAAvalonia 转为 config.json，不覆盖老用户配置
+    config_template = working_dir / "config-template" / "config.template.json"
+    if config_template.exists():
+        (install_path / "config").mkdir(parents=True, exist_ok=True)
+        shutil.copy2(
+            config_template,
+            install_path / "config" / "config.template.json",
+        )
+
 
 def install_agent():
     shutil.copytree(

@@ -539,7 +539,7 @@
             "param": {
                 "custom_recognition": "CompareNumbers",
                 "custom_recognition_param": {
-                    "operator": "=",
+                    "operator": "==",
                     "separator": "/",
                     "value": 0
                 },

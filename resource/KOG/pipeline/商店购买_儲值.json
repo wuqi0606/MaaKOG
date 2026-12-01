@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1795251085536,
+            "lastSyncTime": 1795829274649,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "E:\\.Workspace\\MAA\\MaaKOG\\resource\\KOG\\pipeline\\商店购买_儲值.json",
             "savedViewport": {
-                "x": -2216,
-                "y": 172,
-                "zoom": 0.59
+                "x": -1673,
+                "y": 206,
+                "zoom": 0.51
             },
             "filename": "商店购买_儲值",
             "version": "v2.1.3"
@@ -137,6 +137,12 @@
         "recognition": {
             "type": "TemplateMatch",
             "param": {
+                "roi": [
+                    168,
+                    1178,
+                    548,
+                    99
+                ],
                 "template": [
                     "禮包.png"
                 ]

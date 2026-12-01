@@ -1,0 +1,541 @@
+{
+    "$__mpe_config_每日奖励领取": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1796094638378,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "E:\\.Workspace\\MAA\\MaaKOG\\resource\\KOG\\pipeline\\每日奖励领取.json",
+            "savedViewport": {
+                "x": -1908,
+                "y": 67,
+                "zoom": 0.51
+            },
+            "filename": "每日奖励领取",
+            "version": "v2.1.3"
+        }
+    },
+    "$__mpe_external_主界面_每日奖励领取": {
+        "$__mpe_code": {
+            "position": {
+                "x": 3713,
+                "y": 1311
+            }
+        }
+    },
+    "$__mpe_external_空节点_每日奖励领取": {
+        "$__mpe_code": {
+            "position": {
+                "x": 6482,
+                "y": 1643
+            }
+        }
+    },
+    "$__mpe_external_返回入口_每日奖励领取": {
+        "$__mpe_code": {
+            "position": {
+                "x": 4091,
+                "y": 1648
+            }
+        }
+    },
+    "$__mpe_external_點擊任意位置繼續_每日奖励领取": {
+        "$__mpe_code": {
+            "position": {
+                "x": 6460,
+                "y": 803
+            }
+        }
+    },
+    "VIP礼包_每日奖励": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    550,
+                    438,
+                    144,
+                    25
+                ],
+                "expected": [
+                    "每日禮包"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    628,
+                    407,
+                    1,
+                    1
+                ]
+            }
+        },
+        "timeout": 5000,
+        "on_error": [
+            "空节点"
+        ],
+        "next": [
+            "點擊任意位置繼續"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4917,
+                "y": 659
+            }
+        }
+    },
+    "主界面检测奖励_每日奖励": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "主界面检测.png"
+                ]
+            }
+        },
+        "next": [
+            "[JumpBack]文姬管家",
+            "[JumpBack]儲值_每日奖励",
+            "返回入口"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3705,
+                "y": 757
+            }
+        }
+    },
+    "儲值_每日奖励": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    623,
+                    152,
+                    79,
+                    530
+                ],
+                "expected": [
+                    "儲值"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    0,
+                    -20,
+                    0,
+                    0
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "next": [
+            "儲值页面_每日奖励",
+            "[JumpBack]儲值_每日奖励"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4120,
+                "y": 1211
+            }
+        }
+    },
+    "儲值页面_每日奖励": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    168,
+                    1253,
+                    548,
+                    25
+                ],
+                "expected": [
+                    "儲值"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    0,
+                    -20,
+                    0,
+                    0
+                ]
+            }
+        },
+        "timeout": 10000,
+        "rate_limit": 2000,
+        "next": [
+            "[JumpBack]VIP礼包_每日奖励",
+            "[JumpBack]月卡_每日奖励",
+            "[JumpBack]每日禮包_每日奖励"
+        ],
+        "on_error": [
+            "空节点"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4473,
+                "y": 1193
+            }
+        }
+    },
+    "工作中_文姬管家": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    244,
+                    1076,
+                    244,
+                    42
+                ],
+                "expected": [
+                    "管家工作中"
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 5197,
+                "y": 470
+            }
+        }
+    },
+    "工作日誌_文姬管家": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    279,
+                    163,
+                    168,
+                    46
+                ],
+                "expected": [
+                    "工作日誌"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    60,
+                    1231,
+                    2,
+                    2
+                ]
+            }
+        },
+        "repeat": 3,
+        "repeat_delay": 200,
+        "$__mpe_code": {
+            "position": {
+                "x": 5177,
+                "y": 25
+            }
+        }
+    },
+    "文姬管家": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    507,
+                    250,
+                    96,
+                    100
+                ],
+                "expected": [
+                    "文姬管家"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    0,
+                    -20,
+                    0,
+                    0
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "next": [
+            "文姬管家页面",
+            "[JumpBack]文姬管家"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4156,
+                "y": 242
+            }
+        }
+    },
+    "文姬管家页面": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    285,
+                    114,
+                    159,
+                    41
+                ],
+                "expected": [
+                    "文姬管家"
+                ]
+            }
+        },
+        "next": [
+            "開始工作_文姬管家"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4508,
+                "y": 283
+            }
+        }
+    },
+    "月卡_每日奖励": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    168,
+                    1253,
+                    548,
+                    25
+                ],
+                "expected": [
+                    "月卡"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    0,
+                    -20,
+                    0,
+                    0
+                ]
+            }
+        },
+        "timeout": 5000,
+        "next": [
+            "[JumpBack]月卡_繼續領取",
+            "[JumpBack]月卡_領取"
+        ],
+        "on_error": [
+            "空节点"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4919,
+                "y": 1109
+            }
+        }
+    },
+    "月卡_繼續領取": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    116,
+                    987,
+                    150,
+                    38
+                ],
+                "expected": [
+                    "繼續領取"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "timeout": 5000,
+        "next": [
+            "點擊任意位置繼續"
+        ],
+        "on_error": [
+            "空节点"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5324,
+                "y": 849
+            }
+        }
+    },
+    "月卡_領取": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    492,
+                    984,
+                    82,
+                    41
+                ],
+                "expected": [
+                    "領取"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "timeout": 5000,
+        "next": [
+            "點擊任意位置繼續"
+        ],
+        "on_error": [
+            "空节点"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5323,
+                "y": 1233
+            }
+        }
+    },
+    "每日奖励领取": {
+        "next": [
+            "主界面检测奖励_每日奖励",
+            "[JumpBack]主界面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3301,
+                "y": 981
+            }
+        }
+    },
+    "每日禮包_每日奖励": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    168,
+                    1253,
+                    548,
+                    25
+                ],
+                "expected": [
+                    "每日禮包"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    0,
+                    -20,
+                    0,
+                    0
+                ]
+            }
+        },
+        "timeout": 5000,
+        "next": [
+            "每日禮包_钻石"
+        ],
+        "on_error": [
+            "空节点"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4919,
+                "y": 1576
+            }
+        }
+    },
+    "每日禮包_钻石": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    545,
+                    423,
+                    60,
+                    35
+                ],
+                "expected": [
+                    "钻石"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "timeout": 5000,
+        "next": [
+            "點擊任意位置繼續"
+        ],
+        "on_error": [
+            "空节点"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5317,
+                "y": 1608
+            }
+        }
+    },
+    "開始工作_文姬管家": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    283,
+                    1078,
+                    156,
+                    42
+                ],
+                "expected": [
+                    "開始工作"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "timeout": 30000,
+        "rate_limit": 3000,
+        "next": [
+            "工作日誌_文姬管家",
+            "[JumpBack]點擊任意位置繼續",
+            "[JumpBack]工作中_文姬管家"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4820,
+                "y": 248
+            }
+        }
+    }
+}
