@@ -3,13 +3,13 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796181643635,
+            "lastSyncTime": 1796183333949,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "E:\\.Workspace\\MAA\\MaaKOG\\resource\\KOG\\pipeline\\活动奖励_進擊的阿羽.json",
             "savedViewport": {
-                "x": -2513,
-                "y": 273,
+                "x": -3015,
+                "y": 513,
                 "zoom": 0.61
             },
             "filename": "活动奖励_進擊的阿羽",
@@ -77,8 +77,8 @@
     "$__mpe_external_點擊任意位置繼續_活动奖励_進擊的阿羽": {
         "$__mpe_code": {
             "position": {
-                "x": 7058,
-                "y": 337
+                "x": 7096,
+                "y": 393
             }
         }
     },
@@ -161,7 +161,7 @@
     },
     "塞子数大于0_進擊的阿羽": {
         "next": [
-            "點擊任意位置繼續",
+            "[JumpBack]點擊任意位置繼續",
             "塞子6_進擊的阿羽",
             "骰子列表_進擊的阿羽"
         ],
@@ -283,6 +283,34 @@
             }
         }
     },
+    "火箭(自动完成一圈)_進擊的阿羽": {
+        "max_hit": 1,
+        "action": {
+            "type": "Custom",
+            "param": {
+                "custom_action": "ReadCountSetMaxHit",
+                "custom_action_param": {
+                    "hint_node": "火箭次数日志",
+                    "hint_template": "火箭剩余次数：{count}",
+                    "max_limit": -1,
+                    "ocr_node": "火箭次数OCR",
+                    "target": "火箭数大于0_進擊的阿羽"
+                }
+            }
+        },
+        "next": [
+            "[JumpBack]火箭次数日志",
+            "[JumpBack]點擊任意位置繼續",
+            "[JumpBack]火箭数大于0_進擊的阿羽",
+            "火箭数等于0_進擊的阿羽"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5460,
+                "y": 567
+            }
+        }
+    },
     "火箭数大于0_進擊的阿羽": {
         "next": [
             "火箭点击_進擊的阿羽",
@@ -299,8 +327,8 @@
     "火箭数等于0_進擊的阿羽": {
         "$__mpe_code": {
             "position": {
-                "x": 5813,
-                "y": 702
+                "x": 5803,
+                "y": 761
             }
         }
     },
@@ -334,34 +362,6 @@
             "position": {
                 "x": 6184,
                 "y": 177
-            }
-        }
-    },
-    "火箭(自动完成一圈)_進擊的阿羽": {
-        "max_hit": 1,
-        "action": {
-            "type": "Custom",
-            "param": {
-                "custom_action": "ReadCountSetMaxHit",
-                "custom_action_param": {
-                    "hint_node": "火箭次数日志",
-                    "hint_template": "火箭剩余次数：{count}",
-                    "max_limit": -1,
-                    "ocr_node": "火箭次数OCR",
-                    "target": "火箭数大于0_進擊的阿羽"
-                }
-            }
-        },
-        "next": [
-            "[JumpBack]火箭次数日志",
-            "[JumpBack]點擊任意位置繼續",
-            "[JumpBack]火箭数大于0_進擊的阿羽",
-            "火箭数等于0_進擊的阿羽"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5460,
-                "y": 567
             }
         }
     },
