@@ -1,0 +1,482 @@
+{
+    "$__mpe_config_活动奖励_大富翁": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1796181619913,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "E:\\.Workspace\\MAA\\MaaKOG\\resource\\KOG\\pipeline\\活动奖励_大富翁.json",
+            "savedViewport": {
+                "x": -2602,
+                "y": 424,
+                "zoom": 0.61
+            },
+            "filename": "活动奖励_大富翁",
+            "version": "v2.1.3"
+        }
+    },
+    "$__mpe_external_主界面_活动奖励_大富翁": {
+        "$__mpe_code": {
+            "position": {
+                "x": 3782,
+                "y": 771
+            }
+        }
+    },
+    "$__mpe_external_今日不再提示_活动奖励_大富翁": {
+        "$__mpe_code": {
+            "position": {
+                "x": 6182,
+                "y": 465
+            }
+        }
+    },
+    "$__mpe_external_左侧最下_活动奖励_大富翁": {
+        "$__mpe_code": {
+            "position": {
+                "x": 4108,
+                "y": 660
+            }
+        }
+    },
+    "$__mpe_external_火箭次数日志_活动奖励_大富翁": {
+        "$__mpe_code": {
+            "position": {
+                "x": 5468,
+                "y": 437
+            },
+            "handleDirection": "right-left"
+        }
+    },
+    "$__mpe_external_空节点_活动奖励_大富翁": {
+        "$__mpe_code": {
+            "position": {
+                "x": 6582,
+                "y": -731
+            }
+        }
+    },
+    "$__mpe_external_返回入口_活动奖励_大富翁": {
+        "$__mpe_code": {
+            "position": {
+                "x": 5465,
+                "y": 989
+            }
+        }
+    },
+    "$__mpe_external_遙控骰子次数日志_活动奖励_大富翁": {
+        "$__mpe_code": {
+            "position": {
+                "x": 5451,
+                "y": -258
+            },
+            "handleDirection": "right-left"
+        }
+    },
+    "$__mpe_external_點擊任意位置繼續_活动奖励_大富翁": {
+        "$__mpe_code": {
+            "position": {
+                "x": 7058,
+                "y": 337
+            }
+        }
+    },
+    "主界面检测_大富翁奖励": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "主界面检测.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    60,
+                    200,
+                    2,
+                    2
+                ],
+                "end": [
+                    [
+                        60,
+                        700,
+                        2,
+                        2
+                    ]
+                ]
+            }
+        },
+        "post_wait_freezes": {
+            "time": 300,
+            "target": [
+                22,
+                144,
+                75,
+                570
+            ]
+        },
+        "next": [
+            "大富翁奖励",
+            "[JumpBack]左侧最下"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3773,
+                "y": 354
+            }
+        }
+    },
+    "塞子6_大富翁": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    613,
+                    879,
+                    86,
+                    85
+                ],
+                "template": [
+                    "塞子6.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "timeout": 10000,
+        "next": [
+            "點擊任意位置繼續"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6518,
+                "y": -435
+            }
+        }
+    },
+    "塞子数大于0_大富翁": {
+        "next": [
+            "點擊任意位置繼續",
+            "塞子6_大富翁",
+            "骰子列表_大富翁"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5789,
+                "y": -484
+            }
+        }
+    },
+    "塞子数等于0_大富翁": {
+        "$__mpe_code": {
+            "position": {
+                "x": 5802,
+                "y": 90
+            }
+        }
+    },
+    "大富翁奖励": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    0,
+                    144,
+                    118,
+                    570
+                ],
+                "expected": [
+                    "阿羽"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    0,
+                    -20,
+                    0,
+                    0
+                ]
+            }
+        },
+        "timeout": 10000,
+        "next": [
+            "检测_活动页_大富翁奖励",
+            "[JumpBack]大富翁奖励"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4121,
+                "y": 260
+            }
+        }
+    },
+    "检测_活动任务_大富翁奖励": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    11,
+                    849,
+                    86,
+                    24
+                ],
+                "expected": [
+                    "旅行紀錄"
+                ]
+            }
+        },
+        "timeout": 10000,
+        "next": [
+            "[JumpBack]遙控骰子(自选点数)_大富翁",
+            "[JumpBack]火箭(自动完成一圈)_大富翁",
+            "返回入口"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5085,
+                "y": 287
+            }
+        }
+    },
+    "检测_活动页_大富翁奖励": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    150,
+                    1238,
+                    550,
+                    37
+                ],
+                "expected": [
+                    "協力"
+                ]
+            }
+        },
+        "next": [
+            "活动任务_大富翁"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4446,
+                "y": 301
+            }
+        }
+    },
+    "活动任务_大富翁": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    150,
+                    1238,
+                    550,
+                    37
+                ],
+                "expected": [
+                    "大富翁"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    0,
+                    -20,
+                    0,
+                    0
+                ]
+            }
+        },
+        "post_delay": 500,
+        "next": [
+            "检测_活动任务_大富翁奖励",
+            "[JumpBack]活动任务_大富翁"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4764,
+                "y": 277
+            }
+        }
+    },
+    "活动奖励_大富翁": {
+        "next": [
+            "主界面检测_大富翁奖励",
+            "[JumpBack]主界面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3481,
+                "y": 567
+            }
+        }
+    },
+    "火箭数大于0_大富翁": {
+        "next": [
+            "火箭点击_大富翁",
+            "[JumpBack]今日不再提示",
+            "點擊任意位置繼續"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5822,
+                "y": 346
+            }
+        }
+    },
+    "火箭数等于0_大富翁": {
+        "$__mpe_code": {
+            "position": {
+                "x": 5813,
+                "y": 702
+            }
+        }
+    },
+    "火箭点击_大富翁": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    629,
+                    636,
+                    83,
+                    84
+                ],
+                "template": [
+                    "火箭.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    672,
+                    680,
+                    2,
+                    2
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 6184,
+                "y": 177
+            }
+        }
+    },
+    "火箭(自动完成一圈)_大富翁": {
+        "max_hit": 1,
+        "action": {
+            "type": "Custom",
+            "param": {
+                "custom_action": "ReadCountSetMaxHit",
+                "custom_action_param": {
+                    "hint_node": "火箭次数日志",
+                    "hint_template": "火箭剩余次数：{count}",
+                    "max_limit": -1,
+                    "ocr_node": "火箭次数OCR",
+                    "target": "火箭数大于0_大富翁"
+                }
+            }
+        },
+        "next": [
+            "[JumpBack]火箭次数日志",
+            "[JumpBack]點擊任意位置繼續",
+            "[JumpBack]火箭数大于0_大富翁",
+            "火箭数等于0_大富翁"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5460,
+                "y": 567
+            }
+        }
+    },
+    "遙控骰子(自选点数)_大富翁": {
+        "max_hit": 1,
+        "action": {
+            "type": "Custom",
+            "param": {
+                "custom_action": "ReadCountSetMaxHit",
+                "custom_action_param": {
+                    "hint_node": "遙控骰子次数日志",
+                    "hint_template": "遥控骰子剩余次数：{count}",
+                    "max_limit": -1,
+                    "ocr_node": "遙控骰子次数OCR",
+                    "target": "塞子数大于0_大富翁"
+                }
+            }
+        },
+        "next": [
+            "[JumpBack]遙控骰子次数日志",
+            "[JumpBack]點擊任意位置繼續",
+            "[JumpBack]塞子数大于0_大富翁",
+            "塞子数等于0_大富翁"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5450,
+                "y": -111
+            }
+        }
+    },
+    "骰子列表_大富翁": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    354,
+                    967,
+                    157,
+                    154
+                ],
+                "template": [
+                    "遙控骰子列表.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    433,
+                    1040,
+                    2,
+                    2
+                ]
+            }
+        },
+        "post_wait_freezes": {
+            "time": 300,
+            "target": [
+                186,
+                889,
+                505,
+                65
+            ]
+        },
+        "next": [
+            "塞子6_大富翁"
+        ],
+        "on_error": [
+            "空节点"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6169,
+                "y": -778
+            }
+        }
+    }
+}

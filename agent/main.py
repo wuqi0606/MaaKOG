@@ -102,6 +102,7 @@ def main():
 
     import compare_numbers  # noqa: F401
     import my_action  # noqa: F401
+    import dice_counter  # noqa: F401
 
     Toolkit.init_option("./")
 

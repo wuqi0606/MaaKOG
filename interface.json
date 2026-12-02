@@ -51,7 +51,13 @@
             "group": [
                 "日常"
             ],
-            "default_check": true
+            "default_check": true,
+            "option": [
+                "超值特惠",
+                "養成禮包",
+                "英魂禮包",
+                "装備強化禮包"
+            ]
         },
         {
             "name": "礼包购买_啟示錄",
@@ -560,6 +566,122 @@
                     "name": "No",
                     "pipeline_override": {
                         "火箭（自动完成一圈）": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "controller": [
+                "安卓端（模拟器）"
+            ],
+            "resource": [
+                "KOG"
+            ]
+        },
+        "超值特惠": {
+            "type": "switch",
+            "label": "超值特惠",
+            "default_case": "Yes",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "超值特惠": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "超值特惠": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "controller": [
+                "安卓端（模拟器）"
+            ],
+            "resource": [
+                "KOG"
+            ]
+        },
+        "養成禮包": {
+            "type": "switch",
+            "label": "養成禮包",
+            "default_case": "Yes",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "養成禮包": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "養成禮包": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "controller": [
+                "安卓端（模拟器）"
+            ],
+            "resource": [
+                "KOG"
+            ]
+        },
+        "英魂禮包": {
+            "type": "switch",
+            "label": "英魂禮包",
+            "default_case": "Yes",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "英魂禮包": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "英魂禮包": {
+                            "enabled": false
+                        }
+                    }
+                }
+            ],
+            "controller": [
+                "安卓端（模拟器）"
+            ],
+            "resource": [
+                "KOG"
+            ]
+        },
+        "装備強化禮包": {
+            "type": "switch",
+            "label": "装備強化禮包",
+            "default_case": "Yes",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "pipeline_override": {
+                        "装備強化禮包": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "pipeline_override": {
+                        "装備強化禮包": {
                             "enabled": false
                         }
                     }

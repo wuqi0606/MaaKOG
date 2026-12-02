@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796088695015,
+            "lastSyncTime": 1796180818787,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "E:\\.Workspace\\MAA\\MaaKOG\\resource\\KOG\\pipeline\\活动奖励_沈魚落雁.json",
             "savedViewport": {
-                "x": -2046,
-                "y": 210,
-                "zoom": 0.51
+                "x": -2448,
+                "y": 314,
+                "zoom": 0.59
             },
             "filename": "活动奖励_沈魚落雁",
             "version": "v2.1.3"
@@ -30,6 +30,15 @@
                 "x": 3954,
                 "y": 621
             }
+        }
+    },
+    "$__mpe_external_羽毛次数日志_活动奖励_沈魚落雁": {
+        "$__mpe_code": {
+            "position": {
+                "x": 5008,
+                "y": 172
+            },
+            "handleDirection": "right-left"
         }
     },
     "$__mpe_external_返回入口_活动奖励_沈魚落雁": {
@@ -88,6 +97,75 @@
             }
         }
     },
+    "检测_活动任务_沉魚落雁": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    553,
+                    255,
+                    114,
+                    37
+                ],
+                "expected": [
+                    "跳過動畫"
+                ]
+            }
+        },
+        "action": {
+            "type": "Custom",
+            "param": {
+                "custom_action": "ReadCountSetMaxHit",
+                "custom_action_param": {
+                    "hint_node": "羽毛次数日志",
+                    "hint_template": "羽毛剩余次数：{count}",
+                    "max_limit": -1,
+                    "ocr_node": "羽毛次数OCR",
+                    "target": "羽毛数量大于0_沉魚落雁奖励"
+                }
+            }
+        },
+        "timeout": 10000,
+        "next": [
+            "[JumpBack]羽毛次数日志",
+            "[JumpBack]羽毛数量大于0_沉魚落雁奖励",
+            "羽毛数量等于0_沉魚落雁奖励"
+        ],
+        "on_error": [
+            "返回入口"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4992,
+                "y": 308
+            }
+        }
+    },
+    "检测_活动页_沉魚落雁奖励": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    150,
+                    1238,
+                    550,
+                    37
+                ],
+                "expected": [
+                    "協力"
+                ]
+            }
+        },
+        "next": [
+            "活动任务_沉魚落雁"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4298,
+                "y": 285
+            }
+        }
+    },
     "沉魚落雁奖励": {
         "recognition": {
             "type": "OCR",
@@ -123,118 +201,6 @@
             "position": {
                 "x": 3956,
                 "y": 229
-            }
-        }
-    },
-    "检测_活动任务_沉魚落雁": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    553,
-                    255,
-                    114,
-                    37
-                ],
-                "expected": [
-                    "跳過動畫"
-                ]
-            }
-        },
-        "timeout": 10000,
-        "on_error": [
-            "返回入口"
-        ],
-        "next": [
-            "[JumpBack]羽毛数量大于0_沉魚落雁奖励",
-            "羽毛数量等于0_沉魚落雁奖励"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4996,
-                "y": 309
-            }
-        }
-    },
-    "检测_活动页_沉魚落雁奖励": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    150,
-                    1238,
-                    550,
-                    37
-                ],
-                "expected": [
-                    "協力"
-                ]
-            }
-        },
-        "next": [
-            "活动任务_沉魚落雁"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4298,
-                "y": 285
-            }
-        }
-    },
-    "羽毛数量大于0_沉魚落雁奖励": {
-        "recognition": {
-            "type": "Custom",
-            "param": {
-                "custom_recognition": "CompareNumbers",
-                "custom_recognition_param": {
-                    "operator": ">",
-                    "separator": "/",
-                    "value": 0
-                },
-                "roi": [
-                    616,
-                    1138,
-                    80,
-                    23
-                ]
-            }
-        },
-        "next": [
-            "点击羽毛__沉魚落雁奖励",
-            "点击最下方任意_沉魚落雁奖励"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5391,
-                "y": 88
-            }
-        }
-    },
-    "羽毛数量等于0_沉魚落雁奖励": {
-        "recognition": {
-            "type": "Custom",
-            "param": {
-                "custom_recognition": "CompareNumbers",
-                "custom_recognition_param": {
-                    "operator": "==",
-                    "separator": "/",
-                    "value": 0
-                },
-                "roi": [
-                    616,
-                    1138,
-                    80,
-                    23
-                ]
-            }
-        },
-        "next": [
-            "返回入口"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5396,
-                "y": 493
             }
         }
     },
@@ -302,12 +268,12 @@
                     "沈魚落雁奖励1.png",
                     "沈魚落雁奖励2.png",
                     "沈魚落雁奖励3.png",
-                    "沈魚落雁奖励4.png",
+                    "沈魚落雁奖励10.png",
                     "沈魚落雁奖励5.png",
                     "沈魚落雁奖励6.png",
                     "沈魚落雁奖励7.png",
                     "沈魚落雁奖励9.png",
-                    "沈魚落雁奖励10.png"
+                    "沈魚落雁奖励4.png"
                 ]
             }
         },
@@ -316,8 +282,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 5844,
-                "y": 173
+                "x": 5812,
+                "y": 180
             }
         }
     },
@@ -342,8 +308,32 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 5841,
-                "y": -173
+                "x": 5809,
+                "y": -178
+            }
+        }
+    },
+    "羽毛数量大于0_沉魚落雁奖励": {
+        "post_delay": 100,
+        "next": [
+            "点击羽毛__沉魚落雁奖励",
+            "点击最下方任意_沉魚落雁奖励"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5391,
+                "y": 78
+            }
+        }
+    },
+    "羽毛数量等于0_沉魚落雁奖励": {
+        "next": [
+            "返回入口"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5396,
+                "y": 493
             }
         }
     }

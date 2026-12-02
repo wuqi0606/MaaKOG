@@ -3,25 +3,17 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796106986920,
+            "lastSyncTime": 1796181643635,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "E:\\.Workspace\\MAA\\MaaKOG\\resource\\KOG\\pipeline\\活动奖励_進擊的阿羽.json",
             "savedViewport": {
-                "x": -2744,
-                "y": 404,
-                "zoom": 0.58
+                "x": -2513,
+                "y": 273,
+                "zoom": 0.61
             },
             "filename": "活动奖励_進擊的阿羽",
             "version": "v2.1.3"
-        }
-    },
-    "$__mpe_external_空节点_活动奖励_進擊的阿羽": {
-        "$__mpe_code": {
-            "position": {
-                "x": 6572,
-                "y": -37
-            }
         }
     },
     "$__mpe_external_主界面_活动奖励_進擊的阿羽": {
@@ -48,6 +40,23 @@
             }
         }
     },
+    "$__mpe_external_火箭次数日志_活动奖励_進擊的阿羽": {
+        "$__mpe_code": {
+            "position": {
+                "x": 5468,
+                "y": 437
+            },
+            "handleDirection": "right-left"
+        }
+    },
+    "$__mpe_external_空节点_活动奖励_進擊的阿羽": {
+        "$__mpe_code": {
+            "position": {
+                "x": 6582,
+                "y": -731
+            }
+        }
+    },
     "$__mpe_external_返回入口_活动奖励_進擊的阿羽": {
         "$__mpe_code": {
             "position": {
@@ -56,11 +65,20 @@
             }
         }
     },
+    "$__mpe_external_遙控骰子次数日志_活动奖励_進擊的阿羽": {
+        "$__mpe_code": {
+            "position": {
+                "x": 5451,
+                "y": -258
+            },
+            "handleDirection": "right-left"
+        }
+    },
     "$__mpe_external_點擊任意位置繼續_活动奖励_進擊的阿羽": {
         "$__mpe_code": {
             "position": {
-                "x": 7033,
-                "y": 436
+                "x": 7058,
+                "y": 337
             }
         }
     },
@@ -136,28 +154,12 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6548,
-                "y": -421
+                "x": 6518,
+                "y": -435
             }
         }
     },
     "塞子数大于0_進擊的阿羽": {
-        "recognition": {
-            "type": "Custom",
-            "param": {
-                "custom_recognition": "CompareNumbers",
-                "custom_recognition_param": {
-                    "operator": ">",
-                    "value": 0
-                },
-                "roi": [
-                    382,
-                    1083,
-                    74,
-                    33
-                ]
-            }
-        },
         "next": [
             "點擊任意位置繼續",
             "塞子6_進擊的阿羽",
@@ -165,32 +167,16 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 5827,
-                "y": -378
+                "x": 5789,
+                "y": -484
             }
         }
     },
     "塞子数等于0_進擊的阿羽": {
-        "recognition": {
-            "type": "Custom",
-            "param": {
-                "custom_recognition": "CompareNumbers",
-                "custom_recognition_param": {
-                    "operator": "==",
-                    "value": 0
-                },
-                "roi": [
-                    382,
-                    1083,
-                    74,
-                    33
-                ]
-            }
-        },
         "$__mpe_code": {
             "position": {
-                "x": 5807,
-                "y": 35
+                "x": 5802,
+                "y": 90
             }
         }
     },
@@ -211,8 +197,8 @@
         },
         "timeout": 10000,
         "next": [
-            "[JumpBack]遙控骰子（自选点数）",
-            "[JumpBack]火箭（自动完成一圈）",
+            "[JumpBack]遙控骰子(自选点数)_進擊的阿羽",
+            "[JumpBack]火箭(自动完成一圈)_進擊的阿羽",
             "返回入口"
         ],
         "$__mpe_code": {
@@ -298,22 +284,6 @@
         }
     },
     "火箭数大于0_進擊的阿羽": {
-        "recognition": {
-            "type": "Custom",
-            "param": {
-                "custom_recognition": "CompareNumbers",
-                "custom_recognition_param": {
-                    "operator": ">",
-                    "value": 0
-                },
-                "roi": [
-                    631,
-                    723,
-                    82,
-                    22
-                ]
-            }
-        },
         "next": [
             "火箭点击_進擊的阿羽",
             "[JumpBack]今日不再提示",
@@ -327,22 +297,6 @@
         }
     },
     "火箭数等于0_進擊的阿羽": {
-        "recognition": {
-            "type": "Custom",
-            "param": {
-                "custom_recognition": "CompareNumbers",
-                "custom_recognition_param": {
-                    "operator": "==",
-                    "value": 0
-                },
-                "roi": [
-                    631,
-                    723,
-                    82,
-                    22
-                ]
-            }
-        },
         "$__mpe_code": {
             "position": {
                 "x": 5813,
@@ -383,9 +337,23 @@
             }
         }
     },
-    "火箭（自动完成一圈）": {
+    "火箭(自动完成一圈)_進擊的阿羽": {
         "max_hit": 1,
+        "action": {
+            "type": "Custom",
+            "param": {
+                "custom_action": "ReadCountSetMaxHit",
+                "custom_action_param": {
+                    "hint_node": "火箭次数日志",
+                    "hint_template": "火箭剩余次数：{count}",
+                    "max_limit": -1,
+                    "ocr_node": "火箭次数OCR",
+                    "target": "火箭数大于0_進擊的阿羽"
+                }
+            }
+        },
         "next": [
+            "[JumpBack]火箭次数日志",
             "[JumpBack]點擊任意位置繼續",
             "[JumpBack]火箭数大于0_進擊的阿羽",
             "火箭数等于0_進擊的阿羽"
@@ -435,9 +403,23 @@
             }
         }
     },
-    "遙控骰子（自选点数）": {
+    "遙控骰子(自选点数)_進擊的阿羽": {
         "max_hit": 1,
+        "action": {
+            "type": "Custom",
+            "param": {
+                "custom_action": "ReadCountSetMaxHit",
+                "custom_action_param": {
+                    "hint_node": "遙控骰子次数日志",
+                    "hint_template": "遥控骰子剩余次数：{count}",
+                    "max_limit": -1,
+                    "ocr_node": "遙控骰子次数OCR",
+                    "target": "塞子数大于0_進擊的阿羽"
+                }
+            }
+        },
         "next": [
+            "[JumpBack]遙控骰子次数日志",
             "[JumpBack]點擊任意位置繼續",
             "[JumpBack]塞子数大于0_進擊的阿羽",
             "塞子数等于0_進擊的阿羽"
@@ -492,8 +474,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6180,
-                "y": -270
+                "x": 6169,
+                "y": -778
             }
         }
     }

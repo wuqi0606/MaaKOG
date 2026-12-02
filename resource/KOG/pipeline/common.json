@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796103554034,
+            "lastSyncTime": 1796180432048,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "E:\\.Workspace\\MAA\\MaaKOG\\resource\\KOG\\pipeline\\common.json",
             "savedViewport": {
-                "x": -1910,
-                "y": 203,
-                "zoom": 0.39
+                "x": -4915,
+                "y": 643,
+                "zoom": 0.61
             },
             "filename": "common",
             "version": "v2.1.3"
@@ -129,8 +129,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 7203,
-                "y": 1715
+                "x": 7201,
+                "y": 1987
             }
         }
     },
@@ -169,14 +169,109 @@
             }
         }
     },
+    "今日不再提示": {
+        "max_hit": 2,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    259,
+                    659,
+                    194,
+                    64
+                ],
+                "expected": [
+                    "今日不再提示"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "确认"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8057,
+                "y": 1069
+            }
+        }
+    },
     "任务结束": {
         "action": {
             "type": "StopTask"
         },
         "$__mpe_code": {
             "position": {
-                "x": 7634,
-                "y": 1121
+                "x": 7622,
+                "y": 1111
+            }
+        }
+    },
+    "優惠大回禮": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    104,
+                    399,
+                    508,
+                    113
+                ],
+                "expected": [
+                    "優惠大回禮"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    661,
+                    86,
+                    1,
+                    1
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 7206,
+                "y": 1726
+            }
+        }
+    },
+    "優惠大回禮_主界面": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    104,
+                    399,
+                    508,
+                    113
+                ],
+                "expected": [
+                    "優惠大回禮"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    661,
+                    86,
+                    1,
+                    1
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 7267,
+                "y": 3514
             }
         }
     },
@@ -434,6 +529,67 @@
             }
         }
     },
+    "火箭次数OCR": {
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "CountBeforeSlash",
+                "roi": [
+                    631,
+                    723,
+                    82,
+                    22
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 9324,
+                "y": -573
+            }
+        }
+    },
+    "火箭次数日志": {
+        "max_hit": 1,
+        "focus": {
+            "Node.Action.Starting": {
+                "display": [
+                    "log"
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 9317,
+                "y": -238
+            }
+        }
+    },
+    "确认": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    317,
+                    766,
+                    88,
+                    42
+                ],
+                "expected": [
+                    "確定"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 8392,
+                "y": 1099
+            }
+        }
+    },
     "確定要使用钻石": {
         "recognition": {
             "type": "OCR",
@@ -473,6 +629,50 @@
             "position": {
                 "x": 7287,
                 "y": 129
+            }
+        }
+    },
+    "空节点": {
+        "$__mpe_code": {
+            "position": {
+                "x": 7294,
+                "y": 511
+            }
+        }
+    },
+    "羽毛次数OCR": {
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "CountBeforeSlash",
+                "roi": [
+                    616,
+                    1138,
+                    80,
+                    23
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 9698,
+                "y": -573
+            }
+        }
+    },
+    "羽毛次数日志": {
+        "max_hit": 1,
+        "focus": {
+            "Node.Action.Starting": {
+                "display": [
+                    "log"
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 9701,
+                "y": -248
             }
         }
     },
@@ -594,6 +794,42 @@
             }
         }
     },
+    "遙控骰子次数OCR": {
+        "recognition": {
+            "type": "Custom",
+            "param": {
+                "custom_recognition": "CountBeforeSlash",
+                "roi": [
+                    382,
+                    1083,
+                    74,
+                    33
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 8935,
+                "y": -576
+            }
+        }
+    },
+    "遙控骰子次数日志": {
+        "max_hit": 1,
+        "focus": {
+            "Node.Action.Starting": {
+                "display": [
+                    "log"
+                ]
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 8915,
+                "y": -237
+            }
+        }
+    },
     "阀门_主界面": {
         "post_wait_freezes": {
             "time": 300,
@@ -630,8 +866,8 @@
         "next": [
             "主界面检测_返回",
             "返回按钮",
-            "主界面_返回",
             "優惠大回禮",
+            "主界面_返回",
             "任务结束"
         ],
         "$__mpe_code": {
@@ -664,134 +900,6 @@
             "position": {
                 "x": 7290,
                 "y": -177
-            }
-        }
-    },
-    "優惠大回禮": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    104,
-                    399,
-                    508,
-                    113
-                ],
-                "expected": [
-                    "優惠大回禮"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    661,
-                    86,
-                    1,
-                    1
-                ]
-            }
-        },
-        "$__mpe_code": {
-            "position": {
-                "x": 7202,
-                "y": 1994
-            }
-        }
-    },
-    "優惠大回禮_主界面": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    104,
-                    399,
-                    508,
-                    113
-                ],
-                "expected": [
-                    "優惠大回禮"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    661,
-                    86,
-                    1,
-                    1
-                ]
-            }
-        },
-        "$__mpe_code": {
-            "position": {
-                "x": 7267,
-                "y": 3514
-            }
-        }
-    },
-    "空节点": {
-        "$__mpe_code": {
-            "position": {
-                "x": 7294,
-                "y": 511
-            }
-        }
-    },
-    "确认": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    317,
-                    766,
-                    88,
-                    42
-                ],
-                "expected": [
-                    "確定"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "$__mpe_code": {
-            "position": {
-                "x": 8392,
-                "y": 1099
-            }
-        }
-    },
-    "今日不再提示": {
-        "max_hit": 2,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    259,
-                    659,
-                    194,
-                    64
-                ],
-                "expected": [
-                    "今日不再提示"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "确认"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 8057,
-                "y": 1069
             }
         }
     }
