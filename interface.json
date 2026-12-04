@@ -528,7 +528,7 @@
                 {
                     "name": "Yes",
                     "pipeline_override": {
-                        "遙控骰子（自选点数）": {
+                        "遙控骰子(自选点数)_進擊的阿羽": {
                             "enabled": true
                         }
                     }
@@ -536,7 +536,7 @@
                 {
                     "name": "No",
                     "pipeline_override": {
-                        "遙控骰子（自选点数）": {
+                        "遙控骰子(自选点数)_進擊的阿羽": {
                             "enabled": false
                         }
                     }
@@ -557,7 +557,7 @@
                 {
                     "name": "Yes",
                     "pipeline_override": {
-                        "火箭（自动完成一圈）": {
+                        "火箭(自动完成一圈)_進擊的阿羽": {
                             "enabled": true
                         }
                     }
@@ -565,7 +565,7 @@
                 {
                     "name": "No",
                     "pipeline_override": {
-                        "火箭（自动完成一圈）": {
+                        "火箭(自动完成一圈)_進擊的阿羽": {
                             "enabled": false
                         }
                     }

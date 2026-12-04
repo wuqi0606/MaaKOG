@@ -3,13 +3,13 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796183290554,
+            "lastSyncTime": 1796183309935,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "E:\\.Workspace\\MAA\\MaaKOG\\resource\\KOG\\pipeline\\活动奖励_沈魚落雁.json",
             "savedViewport": {
-                "x": -3647,
-                "y": 162,
+                "x": -2387,
+                "y": 12,
                 "zoom": 0.78
             },
             "filename": "活动奖励_沈魚落雁",
@@ -244,6 +244,7 @@
     },
     "活动奖励_沈魚落雁": {
         "next": [
+            "活动任务_沉魚落雁",
             "主界面检测_沉魚落雁奖励",
             "[JumpBack]主界面"
         ],
