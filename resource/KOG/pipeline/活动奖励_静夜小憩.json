@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796704796737,
+            "lastSyncTime": 1796709665268,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "E:\\.Workspace\\MAA\\MaaKOG\\resource\\KOG\\pipeline\\活动奖励_静夜小憩.json",
             "savedViewport": {
-                "x": -4237,
-                "y": -96,
-                "zoom": 0.8
+                "x": -3574,
+                "y": -58,
+                "zoom": 0.7
             },
             "filename": "活动奖励_静夜小憩",
             "version": "v2.1.3"
@@ -235,12 +235,64 @@
             }
         }
     },
+    "活动点击2_静夜小憩": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    54,
+                    424,
+                    609,
+                    449
+                ],
+                "template": [
+                    "莲花.png"
+                ],
+                "order_by": "Horizontal"
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 6246,
+                "y": 484
+            }
+        }
+    },
+    "活动点击4_静夜小憩": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    483,
+                    1003,
+                    68,
+                    40
+                ],
+                "expected": [
+                    "儲存"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 6243,
+                "y": 1070
+            }
+        }
+    },
     "活动道具数量大于0_静夜小憩": {
         "next": [
             "[JumpBack]點擊任意位置繼續",
             "活动点击1_静夜小憩",
             "活动点击2_静夜小憩",
-            "活动点击3_静夜小憩"
+            "活动点击3_静夜小憩",
+            "活动点击4_静夜小憩"
         ],
         "$__mpe_code": {
             "position": {
@@ -323,54 +375,36 @@
             }
         }
     },
-    "活动点击2_静夜小憩": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    54,
-                    424,
-                    609,
-                    449
-                ],
-                "template": [
-                    "莲花.png"
-                ],
-                "order_by": "Horizontal"
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "$__mpe_code": {
-            "position": {
-                "x": 6246,
-                "y": 484
-            }
-        }
-    },
     "活动点击3_静夜小憩": {
         "recognition": {
             "type": "OCR",
             "param": {
                 "roi": [
-                    483,
-                    1003,
-                    68,
+                    294,
+                    227,
+                    131,
                     40
                 ],
                 "expected": [
-                    "儲存"
+                    "道具詳情"
                 ]
             }
         },
         "action": {
-            "type": "Click"
+            "type": "Click",
+            "param": {
+                "target": [
+                    685,
+                    269,
+                    1,
+                    1
+                ]
+            }
         },
         "$__mpe_code": {
             "position": {
-                "x": 6232,
-                "y": 786
+                "x": 6245,
+                "y": 819
             }
         }
     }
