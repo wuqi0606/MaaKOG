@@ -9,12 +9,11 @@ env:
   # - 设置 VERSION 为空字符串时，下载 latest 版本
   # - 设置 VERSION 为具体版本号时（如 v1.2.3），下载指定版本
   #
-  # ⚠️ MAAFW_VERSION 必须锁定，不能用 latest：
-  # agent/main.py 写死 maafw==5.16.1（协议 v8）。若 latest 升到 6.x（协议 v9），
-  # 原生 DLL 与 Python agent 协议不匹配，Agent 启动报
-  # "Protocol version mismatch client: v9 / server: v8" 并反复重试。
-  # 升级前需同步改 agent/main.py 的 _MAAFW_REQUIRED_VERSION 与 maafw Python API。
-  MAAFW_VERSION: "v5.16.1"
+  # ⚠️ MAAFW_VERSION 必须锁定，且必须与以下两处保持同一主版本/协议：
+  #   1) tools/bundle_python_win.py 的 MAAFW_VERSION（内置 Python 的 maafw 包）
+  #   2) agent/main.py 的 _MAAFW_REQUIRED_VERSION（agent 运行时 fallback 安装）
+  # 三处不一致会导致 Agent 启动报 "Protocol version mismatch" 并反复重试。
+  MAAFW_VERSION: "v6.0.0"
   MFAA_VERSION: ""
 
 on:

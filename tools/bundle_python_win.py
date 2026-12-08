@@ -12,7 +12,10 @@ import urllib.request
 import zipfile
 
 PYTHON_VERSION = "3.13.17"
-MAAFW_VERSION = "5.16.1"
+# ⚠️ 必须与 .github/workflows/install.yml 的 MAAFW_VERSION 及
+# agent/main.py 的 _MAAFW_REQUIRED_VERSION 保持同一主版本（协议版本）。
+# 不一致会导致发布包原生 DLL 与内置 Python maafw 协议不匹配，Agent 连不上。
+MAAFW_VERSION = "6.0.0"
 PY_TAG = "313"
 
 PYTHON_URL = (

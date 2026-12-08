@@ -13,9 +13,10 @@ _SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 if _SCRIPT_DIR not in sys.path:
     sys.path.insert(0, _SCRIPT_DIR)
 
-# 与发布包 MaaFramework 原生库版本一致（install.yml 锁定 MAAFW_VERSION=v5.16.1）
+# 与发布包 MaaFramework 原生库版本一致（install.yml 锁定 MAAFW_VERSION=v6.0.0）
 # ⚠️ 必须和 native DLL 同协议版本，否则 Agent 启动报 "Protocol version mismatch"
-_MAAFW_REQUIRED_VERSION = "5.16.1"
+# 另需与 tools/bundle_python_win.py 的 MAAFW_VERSION 保持一致。
+_MAAFW_REQUIRED_VERSION = "6.0.0"
 _PIP_INSTALL_TIMEOUT = 300
 
 
