@@ -14,13 +14,45 @@ from maa.custom_action import CustomAction
 from maa.custom_recognition import CustomRecognition
 
 
+# 带单位的数字：整数或小数 + 可选单位（k/K/万/w/W）
+_NUM_RE = re.compile(r"(\d+(?:\.\d+)?)\s*([kK万wW]?)")
+
+
+def parse_count(text: str) -> int | None:
+    """从文本取首个数字并换算成整数。
+
+    优先「/」前的内容；单位 k=1000，万/w=10000；无单位按原值。
+    无数字返回 None。不支持千分位（1,000 会取到 1）。
+    """
+    if not text:
+        return None
+    head = text.split("/", 1)[0]
+    match = _NUM_RE.search(head)
+    if not match:
+        return None
+    number = float(match.group(1))
+    unit = match.group(2)
+    if unit in ("k", "K"):
+        number *= 1000
+    elif unit in ("万", "w", "W"):
+        number *= 10000
+    return int(number)
+
+
 @AgentServer.custom_recognition("CountBeforeSlash")
 class CountBeforeSlash(CustomRecognition):
     """OCR 读数并截取「/」前的数字，作为节点识别结果返回。
 
     解决原生 OCR 节点无法截取文本的问题：任何节点引用本识别，
-    detail.best_result.text 都是截取后的纯数字（如 100/200 → 100）。
-    无「/」时取首个数字；完全无数字则未命中。
+    detail.count 都是截取换算后的整数（如 100/200 → 100）。
+    无「/」时取首个带单位数字；完全无数字则未命中。
+
+    支持的写法：
+        100k / 100K  → 100000
+        1.2k         → 1200
+        2万           → 20000
+        2000         → 2000
+    单位 k 按 1000（非 1024）。/ 前后都可能有单位，取 / 前的。
     """
 
     def analyze(
@@ -41,12 +73,9 @@ class CountBeforeSlash(CustomRecognition):
             if isinstance(value, str):
                 text = value
 
-        # 优先取 / 前的数字，无 / 则取首个数字
-        match = re.search(r"(\d+)\s*/", text) or re.search(r"\d+", text)
-        if not match:
+        count = parse_count(text)
+        if count is None:
             return CustomRecognition.AnalyzeResult(box=None, detail={"reason": "无数字"})
-
-        count = int(match.group(1) if match.lastindex else match.group())
         return CustomRecognition.AnalyzeResult(
             box=ocr_detail.box if ocr_detail is not None else None,
             detail={"text": str(count), "count": count},
@@ -105,17 +134,16 @@ class ReadCountSetMaxHit(CustomAction):
         if isinstance(best_detail, dict) and isinstance(best_detail.get("count"), int):
             count = best_detail["count"]
 
-        # 兜底：从识别文本里取首个数字（兼容纯 OCR 节点）
+        # 兜底：从识别文本里取数字（兼容纯 OCR 节点，同样支持单位）
         if count is None:
             value: Any = None
             if isinstance(best_detail, dict):
                 value = best_detail.get("text")
             if value is None:
                 value = getattr(best, "text", None)
-            match = re.search(r"\d+", value) if isinstance(value, str) else None
-            if not match:
+            count = parse_count(value) if isinstance(value, str) else None
+            if count is None:
                 return False
-            count = int(match.group())
 
         if max_limit != -1 and count > max_limit:
             return False

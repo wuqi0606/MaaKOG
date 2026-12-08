@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796352994880,
+            "lastSyncTime": 1796698946549,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "E:\\.Workspace\\MAA\\MaaKOG\\resource\\KOG\\pipeline\\活动奖励_進擊的阿羽.json",
             "savedViewport": {
-                "x": -4147,
-                "y": 581,
-                "zoom": 0.8
+                "x": -4132,
+                "y": -152,
+                "zoom": 1.18
             },
             "filename": "活动奖励_進擊的阿羽",
             "version": "v2.1.3"
@@ -274,6 +274,7 @@
     "活动奖励_進擊的阿羽": {
         "next": [
             "活动任务_進擊的阿羽",
+            "進擊的阿羽奖励",
             "主界面检测_進擊的阿羽奖励",
             "[JumpBack]主界面"
         ],
@@ -377,7 +378,7 @@
                     570
                 ],
                 "expected": [
-                    "阿羽"
+                    "進撃の阿羽"
                 ]
             }
         },

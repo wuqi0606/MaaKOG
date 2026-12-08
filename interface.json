@@ -75,6 +75,21 @@
             "default_check": true
         },
         {
+            "name": "礼包购买_静夜小憩",
+            "entry": "礼包购买_静夜小憩",
+            "description": "自动购买静夜小憩礼包",
+            "default_check": true,
+            "group": [
+                "日常"
+            ],
+            "controller": [
+                "安卓端（模拟器）"
+            ],
+            "resource": [
+                "KOG"
+            ]
+        },
+        {
             "name": "礼包购买_進擊的阿羽",
             "entry": "礼包购买_進擊的阿羽",
             "default_check": true,
@@ -88,21 +103,6 @@
                 "KOG"
             ],
             "description": "自动购买進擊的阿羽礼包"
-        },
-        {
-            "name": "礼包购买_沈魚落雁",
-            "entry": "礼包购买_沈魚落雁",
-            "description": "自动购买沈魚落雁礼包",
-            "default_check": true,
-            "group": [
-                "日常"
-            ],
-            "controller": [
-                "安卓端（模拟器）"
-            ],
-            "resource": [
-                "KOG"
-            ]
         },
         {
             "name": "礼包购买_午夜魅影",
@@ -165,6 +165,20 @@
             "default_check": true
         },
         {
+            "name": "活动奖励_静夜小憩",
+            "entry": "活动奖励_静夜小憩",
+            "description": "静夜小憩小游戏",
+            "group": [
+                "小工具"
+            ],
+            "resource": [
+                "KOG"
+            ],
+            "controller": [
+                "安卓端（模拟器）"
+            ]
+        },
+        {
             "name": "活动奖励_進擊的阿羽",
             "entry": "活动奖励_進擊的阿羽",
             "description": "進擊的阿羽小游戏，可选择使用遥控骰子或火箭",
@@ -180,21 +194,6 @@
             "option": [
                 "遥控骰子",
                 "火箭"
-            ]
-        },
-        {
-            "name": "活动奖励_沈魚落雁",
-            "entry": "活动奖励_沈魚落雁",
-            "description": "沈魚落雁小游戏",
-            "default_check": false,
-            "group": [
-                "小工具"
-            ],
-            "controller": [
-                "安卓端（模拟器）"
-            ],
-            "resource": [
-                "KOG"
             ]
         },
         {
