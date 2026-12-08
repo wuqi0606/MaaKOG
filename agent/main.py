@@ -13,7 +13,8 @@ _SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 if _SCRIPT_DIR not in sys.path:
     sys.path.insert(0, _SCRIPT_DIR)
 
-# 与发布包 MaaFramework 原生库版本一致（debug/maafw.log 的 Version v5.16.1）
+# 与发布包 MaaFramework 原生库版本一致（install.yml 锁定 MAAFW_VERSION=v5.16.1）
+# ⚠️ 必须和 native DLL 同协议版本，否则 Agent 启动报 "Protocol version mismatch"
 _MAAFW_REQUIRED_VERSION = "5.16.1"
 _PIP_INSTALL_TIMEOUT = 300
 
@@ -24,7 +25,7 @@ def _ensure_maafw() -> bool:
 
     python_exe = sys.executable
 
-    # 1. 快速检测：能 import maa 且版本是 5.x 就直接用（内置包走这条，不联网）
+    # 1. 快速检测：能 import maa 且版本匹配 _MAAFW_REQUIRED_VERSION 就直接用（内置包走这条，不联网）
     try:
         import maa  # noqa: F401
     except ImportError:
@@ -34,7 +35,7 @@ def _ensure_maafw() -> bool:
             from importlib.metadata import PackageNotFoundError, version
 
             installed = version("maafw")
-            if installed.lstrip("vV").startswith("5."):
+            if installed.lstrip("vV").startswith(_MAAFW_REQUIRED_VERSION.split(".")[0] + "."):
                 print(f"[MaaKOG] maafw {installed} 已就绪", flush=True)
                 return True
             print(f"[MaaKOG] maafw 版本 {installed} 不兼容，需安装 {_MAAFW_REQUIRED_VERSION}", flush=True)
